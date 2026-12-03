@@ -1,0 +1,4 @@
+pymobiledevice3==11.67.1
+mutagen
+numpy
+pywin32; sys_platform == "win32"
