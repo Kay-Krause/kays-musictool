@@ -1,0 +1,41 @@
+Kay's MusicTool – für iPhone
+© 2026 Kay Krause
+
+Bitte vor der Installation lesen.
+
+
+1. LIZENZ
+
+Dieses Programm ist freie Software und wird kostenlos weitergegeben. Du darfst es unter den Bedingungen der GNU General Public License (GPL), Version 3 oder – nach deiner Wahl – jeder späteren Version, nutzen, weitergeben und verändern. Den vollständigen Lizenztext findest du nach der Installation im Programmordner unter „lizenzen\COPYING.txt“.
+
+Der Quellcode des Programms liegt vollständig im Programmordner (Ordner „mp3tool“).
+
+Das Programm enthält Bausteine anderer Autoren, die unter eigenen freien Lizenzen stehen (u. a. GPL, LGPL, MIT, BSD, Apache, PSF). Eine Liste mit allen Bausteinen, Versionen und Lizenzen steht unter „lizenzen\Drittanbieter.txt“, die Lizenztexte im Ordner „lizenzen\pakete“.
+
+
+2. KEINE GEWÄHRLEISTUNG
+
+Das Programm wird kostenlos und so, wie es ist, zur Verfügung gestellt – ohne jede Gewährleistung, soweit gesetzlich zulässig (siehe Abschnitte 15 und 16 der GPL). Die Haftung ist auf Vorsatz und grobe Fahrlässigkeit beschränkt.
+
+Das Programm verschiebt, benennt um und ändert Musikdateien und die iTunes-Mediathek. Es legt dafür vorher eigene Sicherungen an und verschiebt aussortierte Dateien nur in einen Papierkorb-Ordner. Trotzdem: Bitte halte eine eigene Sicherung deiner Musik bereit.
+
+
+3. MARKEN
+
+iPhone, iTunes und Apple sind Marken der Apple Inc., eingetragen in den USA und anderen Ländern. Amazon Music ist eine Marke von Amazon.com, Inc. oder ihren verbundenen Unternehmen. Dieses Programm ist kein Produkt von Apple oder Amazon und wird von ihnen weder unterstützt noch geprüft.
+
+
+4. HINWEISE ZUR NUTZUNG
+
+– Verwende das Programm nur für Musik, an der du Nutzungsrechte hast (z. B. gekaufte und heruntergeladene Titel). Das Programm umgeht keinen Kopierschutz.
+
+– Songtexte stammen aus der freien Datenbank LRCLIB. Sie sind urheberrechtlich geschützt und nur für den privaten Gebrauch bestimmt.
+
+– Die Titelerkennung am Klang nutzt den Dienst AcoustID. Er ist nur für nichtkommerzielle Nutzung kostenlos; jeder Nutzer braucht dafür einen eigenen Benutzerschlüssel (Einstellungen → „Schlüssel holen …“).
+
+– Für fehlende Namen, Cover und Songtexte fragt das Programm Online-Dienste ab (AcoustID, Cover Art Archive, LRCLIB). Dabei werden Audio-Fingerabdrücke bzw. Interpret, Titel und Album übertragen – keine Musikdateien. Die in den Einstellungen eingetragene Kontakt-E-Mail wird an LRCLIB mitgeschickt.
+
+– Beim ersten Installieren lädt das Setup bei Bedarf Python 3.12 und ffmpeg über die Windows-Paketverwaltung (winget) aus dem Internet; dafür gelten deren eigene Lizenzen.
+
+
+Mit „Annehmen“ bestätigst du, dass du diese Hinweise gelesen hast.
